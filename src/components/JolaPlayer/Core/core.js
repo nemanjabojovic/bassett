@@ -1824,20 +1824,6 @@ export default class Core {
   }
 
   async loadInitalMaps() {
-    await this.loadFabric(
-      {
-        name: "hazelnut",
-        map: `${this.resourcesPath}/textures/woods/hazelnut/hazelnut.jpg`,
-        type: "wood",
-        repeatWidth: 10,
-        repeatHeight: 10,
-
-        normalMap: `${
-          this.resourcesPath
-        }/textures/woods/hazelnut/hazelnut_normal.jpg`,
-      },
-      "wood",
-    );
 
     this.materials.push({
       name: "unfinished",
@@ -1879,9 +1865,7 @@ export default class Core {
 
     this.selectedFrame = model;
 
-    model.url = `${this.resourcesPath}/models/${
-      this.brand.modelPath
-    }/static-frames/batch-${model.batchNumber}/${model.sku}/${model.sku}.gltf`;
+    model.url = `${this.resourcesPath}/models/${model.sku}/${model.sku}.gltf`;
 
     this.model.children = [];
 
@@ -1889,19 +1873,7 @@ export default class Core {
       model.url,
       async (result) => {
         try {
-          await this.loadModelMaps(model, result.scene);
-
-          // Monterey
-          if (model?.collectionName === "Monterey") {
-            this.sswLoadTexturePerSku(model, "Wood Frame");
-          }
-
-          if (model.legSwitch) {
-            await this.loadConnectStaticFrameLeg(result.scene, model);
-            window.dispatchEvent(new Event("legSwitchAvailable"));
-          } else {
-            window.dispatchEvent(new Event("legSwitchNotAvailable"));
-          }
+          // await this.loadModelMaps(model, result.scene);
 
           this.model.add(result.scene);
           this.setSize(result.scene);
@@ -1941,20 +1913,7 @@ export default class Core {
             window.dispatchEvent(new Event("animationsNotAvailable"));
           }
 
-          if (model.weltOptions) {
-            window.dispatchEvent(new Event("weltOptions"));
-
-            //TODO: REVIEW THIS
-            Object.keys(model.weltOptions).forEach((option) => {
-              this.setWeltOption(
-                this.WELT_OPTIONS[model.weltOptions.cushion.default],
-                this.WELT_AREAS[option],
-              );
-            });
-          } else {
-            window.dispatchEvent(new Event("NoWeltOptions"));
-          }
-
+    
           this.updateTexture();
 
           this.modelLoaded = true;
