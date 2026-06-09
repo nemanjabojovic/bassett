@@ -1,0 +1,1790 @@
+{
+  "brands": [
+    {
+      "id": "BY",
+      "name": "Bradington Young",
+      "modelPath": "bradington-young"
+    },
+    {
+      "id": "HF",
+      "name": "HF Custom",
+      "modelPath": "hf-custom"
+    },
+    {
+      "id": "SSW",
+      "name": "Sunset West",
+      "modelPath": "sunset-west"
+    },
+    {
+      "id": "MF",
+      "name": "M-Furnishings",
+      "modelPath": "m-furnishings"
+    }
+  ],
+  "collectionOptions": {
+    "armTypes": [
+      {
+        "name": "220 Warner",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "sku": "220",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/220.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInArm": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "221 Sterling",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "sku": "221",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/221.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInArm": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "223 Hanley",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "sku": "223",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/223.jpg",
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "201 Raymond",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "sku": "201",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/201.jpg",
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingWelt": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingOutBackandOutArms": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "202 Reece",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "sku": "202",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/202.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "203 Revelin",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "sku": "203",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/203.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "204 Raiden",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "sku": "204",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/204.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingFootrest": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingInBackBorder": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "206 Robinson",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "sku": "206",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/206.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingFootrest": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "770 Madison",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "770",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/770.jpg",
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "771 Melville",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "771",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/771.jpg",
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "772 Marleigh",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "772",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/772.jpg",
+        "applicationAreas": {
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingInArmInWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "773 Manning",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "773",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/773.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutArm": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInArm": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "774 Mallory",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "774",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/774.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingOutArm": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingInArm": true,
+          "ContrastingInBack": true,
+          "ContrastingWelt": true,
+          "ContrastingArmPanel": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "870 Madison",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "870",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/870.jpg",
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingInBack": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "871 Melville",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "871",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/871.jpg",
+        "applicationAreas": {
+          "ContrastingInBack": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "872 Marleigh",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "872",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/872.jpg",
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingInBack": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "873 Manning",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "873",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/873.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArm": true,
+          "ContrastingOutArm": true,
+          "ContrastingArmPanel": true,
+          "ContrastingInBack": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "874 Mallory",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "sku": "874",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/874.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArm": true,
+          "ContrastingOutArm": true,
+          "ContrastingArmPanel": true,
+          "ContrastingInBack": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Imagine",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "960",
+        "icon": "./resources/icons/bradington-young/luxury-motion/960.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#54",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingArmPanel": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingWelt": true,
+          "ContrastingFootrest": true,
+          "ContrastingCushion-BackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Discovery",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "962",
+        "icon": "./resources/icons/bradington-young/luxury-motion/962.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArm": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingArmPanel": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Nicoletta",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "968",
+        "icon": "./resources/icons/bradington-young/luxury-motion/968.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingTopArm_TopWing": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingWelt": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingBackPillow": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Newman",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "916",
+        "icon": "./resources/icons/bradington-young/luxury-motion/916.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingFootrest": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingInBack": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Whitaker",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "920",
+        "icon": "./resources/icons/bradington-young/luxury-motion/920.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#54",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArm": true,
+          "ContrastingOutsideArm": true,
+          "ContrastingArmPanel": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingWelt": true,
+          "ContrastingCushion-BackPillow": true,
+          "ContrastingInBack": true,
+          "ContrastingOutsideWing": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Johnston",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "949",
+        "icon": "./resources/icons/bradington-young/luxury-motion/949.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingArmPanel": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Hambrick",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "950",
+        "icon": "./resources/icons/bradington-young/luxury-motion/950.jpg",
+        "applicationAreas": {
+          "ContrastingInArm": true,
+          "ContrastingInArmTopArmIAPanel": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingInArmPanel": true,
+          "ContrastingTopArm": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Benson",
+        "collection": "luxury-motion",
+        "brandId": "BY",
+        "sku": "951",
+        "icon": "./resources/icons/bradington-young/luxury-motion/951.jpg",
+        "nails": {
+          "defaultNailFinish": "Natural",
+          "defaultStandardNail": "#9",
+          "standardNail": true,
+          "standardNail#9": true,
+          "standardNail#54": true,
+          "standardNailNone": true
+        },
+        "applicationAreas": {
+          "ContrastingInArmInWing": true,
+          "ContrastingOutArmOutWing": true,
+          "ContrastingOutsideBack": true,
+          "ContrastingExtraBorder": true,
+          "ContrastingBorder": true,
+          "ContrastingCushion": true,
+          "ContrastingCushionHRBkPillow": true,
+          "ContrastingWelt": true
+        },
+        "status": "Complete"
+      },
+      {
+        "name": "Dimitri - LL20",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "sku": "LL20",
+        "icon": "./resources/icons/hf-custom/loft-living/LL20.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Danae - LL21",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "sku": "LL21",
+        "icon": "./resources/icons/hf-custom/loft-living/LL21.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Darrien - LL22",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "sku": "LL22",
+        "icon": "./resources/icons/hf-custom/loft-living/LL22.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Daxton - LL23",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "sku": "LL23",
+        "icon": "./resources/icons/hf-custom/loft-living/LL23.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Dekker - LL24",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "sku": "LL24",
+        "icon": "./resources/icons/hf-custom/loft-living/LL24.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Sage - SM10",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "sku": "SM10",
+        "icon": "./resources/icons/hf-custom/simply-me/SM10.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Sophie - SM11",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "sku": "SM11",
+        "icon": "./resources/icons/hf-custom/simply-me/SM11.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Sariah - SM12",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "sku": "SM12",
+        "icon": "./resources/icons/hf-custom/simply-me/SM12.jpg",
+        "status": "Complete"
+      },
+      {
+        "name": "Sadie - SM13",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "sku": "SM13",
+        "icon": "./resources/icons/hf-custom/simply-me/SM13.jpg",
+        "status": "Complete"
+      }
+    ],
+    "baseTypes": [
+      {
+        "name": "Turned",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/Turned.jpg",
+        "objectNameSuffix": "Turned"
+      },
+      {
+        "name": "Tapered",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/Tapered.jpg",
+        "objectNameSuffix": "Tapered"
+      },
+      {
+        "name": "Turned",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Turned.jpg",
+        "objectNameSuffix": "Turned"
+      },
+      {
+        "name": "Tapered",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Tapered.jpg",
+        "objectNameSuffix": "Tapered"
+      },
+      {
+        "name": "Tapered",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/Tapered.jpg",
+        "objectNameSuffix": "Tapered"
+      },
+      {
+        "name": "Cone",
+        "collection": "plaza-midwood",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/plaza-midwood/Cone.jpg",
+        "objectNameSuffix": "Cone"
+      },
+      {
+        "name": "Square Wood Leg",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/loft-living/Square.jpg",
+        "objectNameSuffix": "Square"
+      },
+      {
+        "name": "Round Synthetic Leg",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/loft-living/Recessed.jpg",
+        "objectNameSuffix": "Recessed"
+      },
+      {
+        "name": "Block Leg",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/simply-me/Block.jpg",
+        "objectNameSuffix": "Block"
+      },
+      {
+        "name": "Tapered Leg",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/simply-me/Tapered.jpg",
+        "objectNameSuffix": "Tapered"
+      },
+      {
+        "name": "Block",
+        "collection": "simply-me",
+        "icon": "./resources/icons/hf-custom/simply-me/Block.jpg",
+        "objectNameSuffix": "Block",
+        "brandId": "HF"
+      },
+      {
+        "name": "Tapered",
+        "collection": "simply-me",
+        "icon": "./resources/icons/hf-custom/simply-me/Tapered.jpg",
+        "objectNameSuffix": "Tapered",
+        "brandId": "HF"
+      },
+      {
+        "name": "Square",
+        "icon": "./resources/icons/hf-custom/loft-living/Square.jpg",
+        "objectNameSuffix": "Square",
+        "brandId": "HF",
+        "collection": "loft-living"
+      },
+      {
+        "name": "Recessed",
+        "icon": "./resources/icons/hf-custom/loft-living/Recessed.jpg",
+        "objectNameSuffix": "Recessed",
+        "brandId": "HF",
+        "collection": "loft-living"
+      }
+    ],
+    "backTypes": [
+      {
+        "id": "1",
+        "name": "Solid Back",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Solid Back.jpg",
+        "objectNameSuffix": "Solid"
+      },
+      {
+        "id": "2",
+        "name": "Two Piece Back",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Two Piece Back.jpg",
+        "objectNameSuffix": "Two_Piece"
+      },
+      {
+        "id": "3",
+        "name": "Boxed Back",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/loft-living/Box.jpg",
+        "objectNameSuffix": "B"
+      },
+      {
+        "id": "4",
+        "name": "Knife Edge",
+        "collection": "loft-living",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/loft-living/Knife.jpg",
+        "objectNameSuffix": "K"
+      },
+      {
+        "id": "5",
+        "name": "Box",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/simply-me/Box.jpg",
+        "objectNameSuffix": "B"
+      },
+      {
+        "id": "6",
+        "name": "Knife",
+        "collection": "simply-me",
+        "brandId": "HF",
+        "icon": "./resources/icons/hf-custom/simply-me/Knife.jpg",
+        "objectNameSuffix": "K"
+      },
+      {
+        "name": "Box",
+        "icon": "./resources/icons/hf-custom/loft-living/Box.jpg",
+        "objectNameSuffix": "B",
+        "brandId": "HF",
+        "collection": "loft-living"
+      },
+      {
+        "name": "Knife",
+        "icon": "./resources/icons/hf-custom/loft-living/Knife.jpg",
+        "objectNameSuffix": "K",
+        "brandId": "HF",
+        "collection": "loft-living"
+      }
+    ],
+    "stitchTypes": [
+      {
+        "name": "Double-Needle",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/Double-Needle.jpg",
+        "objectNameSuffix": "Double-Needle"
+      },
+      {
+        "name": "Welt",
+        "collection": "sectional-seating-by-design",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/sectional-seating-by-design/Welt.jpg",
+        "objectNameSuffix": "Welt"
+      },
+      {
+        "name": "Double-Needle",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Double-Needle.jpg",
+        "objectNameSuffix": "Double-Needle"
+      },
+      {
+        "name": "Welt",
+        "collection": "luxe-for-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/luxe-for-living/Welt.jpg",
+        "objectNameSuffix": "Welt"
+      }
+    ],
+    "seatCushionTypes": [
+      {
+        "id": "1",
+        "name": "Standard",
+        "collection": "loft-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/loft-living/Standard.jpg",
+        "objectNameSuffix": "Standard"
+      },
+      {
+        "id": "2",
+        "name": "Bench",
+        "collection": "loft-living",
+        "brandId": "BY",
+        "icon": "./resources/icons/bradington-young/loft-living/Bench.jpg",
+        "objectNameSuffix": "Bench"
+      },
+      {
+        "name": "Standard",
+        "icon": "./resources/icons/hf-custom/loft-living/Standard.jpg",
+        "objectNameSuffix": "Standard",
+        "brandId": "HF",
+        "collection": "loft-living"
+      },
+      {
+        "name": "Bench",
+        "icon": "./resources/icons/hf-custom/loft-living/Bench.jpg",
+        "objectNameSuffix": "Bench",
+        "brandId": "HF",
+        "collection": "loft-living"
+      }
+    ]
+  },
+  "popularConfigurations": [
+    {
+      "elements": [
+        {
+          "id": "55"
+        },
+        {
+          "id": "67"
+        },
+        {
+          "id": "56"
+        }
+      ],
+      "name": "Motion: 55-67-56",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/55-67-56.jpg",
+      "collection": "luxe-for-living",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "68"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Stationary: 57-68-58",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/57-68-58.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "41"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Stationary: 41-58",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/41-58.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "55"
+        },
+        {
+          "id": "65"
+        },
+        {
+          "id": "56"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Motion: 55-65-56",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/55-65-56.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "66"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Stationary: 57-66-58",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/57-66-58.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "73"
+        },
+        {
+          "id": "37"
+        },
+        {
+          "id": "07"
+        },
+        {
+          "id": "18"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Motion: 73-37-07-18",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/73-37-07-18.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "61"
+        },
+        {
+          "id": "65"
+        },
+        {
+          "id": "56"
+        }
+      ],
+      "collection": "luxe-for-living",
+      "brandId": "BY",
+      "name": "Motion: 61-65-56",
+      "icon": "./resources/icons/bradington-young/luxe-for-living/61-65-56.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "68"
+        },
+        {
+          "id": "84"
+        }
+      ],
+      "name": "Stationary: 57-68-84",
+      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-68-84.jpg",
+      "collection": "sectional-seating-by-design",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "93"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "name": "Stationary: 93-58",
+      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/93-58.jpg",
+      "collection": "sectional-seating-by-design",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "68"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "name": "Stationary: 57-68-58",
+      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-68-58.jpg",
+      "collection": "sectional-seating-by-design",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "42"
+        }
+      ],
+      "name": "Stationary: 57-42",
+      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-42.jpg",
+      "collection": "sectional-seating-by-design",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "93"
+        },
+        {
+          "id": "84"
+        }
+      ],
+      "name": "Stationary: 93-84",
+      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/93-84.jpg",
+      "collection": "sectional-seating-by-design",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "57"
+        },
+        {
+          "id": "38"
+        },
+        {
+          "id": "58"
+        }
+      ],
+      "name": "Stationary: 57-38-58",
+      "icon": "./resources/icons/bradington-young/plaza-midwood/41-38-42.jpg",
+      "collection": "plaza-midwood",
+      "brandId": "BY",
+      "nails": true
+    },
+    {
+      "elements": [
+        {
+          "id": "625-57"
+        },
+        {
+          "id": "625-94"
+        }
+      ],
+      "name": "Stationary: 625-57-625-94",
+      "icon": "./resources/icons/bradington-young/winter/625-57-625-94.jpg",
+      "collection": "winter",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "625-93"
+        },
+        {
+          "id": "625-84"
+        }
+      ],
+      "name": "Stationary: 625-93-625-84",
+      "icon": "./resources/icons/bradington-young/winter/625-93-625-84.jpg",
+      "collection": "winter",
+      "brandId": "BY"
+    },
+    {
+      "elements": [
+        {
+          "id": "M101-835L-F"
+        },
+        {
+          "id": "M101-860-F"
+        },
+        {
+          "id": "M101-835-F"
+        },
+        {
+          "id": "M101-860-F"
+        },
+        {
+          "id": "M101-835R-F"
+        }
+      ],
+      "collection": "lyon-fabric",
+      "brandId": "MF",
+      "name": "M101-835L-F & M101-860-F & M101-835-F & M101-860-F & M101-835R-F",
+      "icon": "./resources/icons/m-furnishings/lyon-fabric/M101-835L-F-M101-860-F-M101-835-F-M101-860-F-M101-835R-F.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "M115-821L-F"
+        },
+        {
+          "id": "M115-870-F"
+        },
+        {
+          "id": "M115-821R-F"
+        }
+      ],
+      "collection": "myrtle-fabric",
+      "brandId": "MF",
+      "name": "M115-821L-F & M115-870-F &M115-821R-F",
+      "icon": "./resources/icons/m-furnishings/myrtle-fabric/M115-821L-F-M115-870-F-M115-821R-F.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7401-015"
+        },
+        {
+          "id": "7401-016"
+        }
+      ],
+      "collection": "chelsea",
+      "brandId": "HF",
+      "name": "7401-015 && 7401-016",
+      "icon": "./resources/icons/hf-custom/chelsea/7401-015-7401-016.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7301-015"
+        },
+        {
+          "id": "7301-017"
+        },
+        {
+          "id": "7301-031"
+        },
+        {
+          "id": "7301-017"
+        },
+        {
+          "id": "7301-017"
+        },
+        {
+          "id": "7301-031"
+        },
+        {
+          "id": "7301-070"
+        }
+      ],
+      "collection": "carmel",
+      "brandId": "HF",
+      "name": "7301-015 && 7301-017 && 7301-031 && 7301-017 && 7301-017 && 7301-031 && 7301-070",
+      "icon": "./resources/icons/hf-custom/carmel/7301-015-7301-017-7301-031-7301-017-7301-017-7301-031-7301-070.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7408-043"
+        },
+        {
+          "id": "7408-017"
+        },
+        {
+          "id": "7408-017"
+        },
+        {
+          "id": "7408-026"
+        }
+      ],
+      "collection": "donte",
+      "brandId": "HF",
+      "name": "7408-043 && 7408-017 && 7408-017 && 7408-026",
+      "icon": "./resources/icons/hf-custom/donte/7408-043-7408-017-7408-017-7408-026.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7054-029"
+        },
+        {
+          "id": "7054-023"
+        }
+      ],
+      "collection": "heath",
+      "brandId": "HF",
+      "name": "7054-029 && 7054-023",
+      "icon": "./resources/icons/hf-custom/heath/7054-029-7054-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7403-015"
+        },
+        {
+          "id": "7403-017"
+        },
+        {
+          "id": "7403-017"
+        },
+        {
+          "id": "7403-026"
+        }
+      ],
+      "collection": "monterey",
+      "brandId": "HF",
+      "name": "7403-015 && 7403-017 && 7403-017 && 7403-026",
+      "icon": "./resources/icons/hf-custom/monterey/7403-015-7403-017-7403-017-7403-026.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "CH7114-035"
+        },
+        {
+          "id": "CH7114-067"
+        },
+        {
+          "id": "CH7114-064"
+        }
+      ],
+      "collection": "larabee",
+      "brandId": "HF",
+      "name": "CH7114-035 && CH7114-067 && CH7114-064",
+      "icon": "./resources/icons/hf-custom/larabee/CH7114-035-CH7114-067-CH7114-064.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7407-015"
+        },
+        {
+          "id": "7407-016"
+        }
+      ],
+      "collection": "venezio",
+      "brandId": "HF",
+      "name": "7407-015 && 7407-016",
+      "icon": "./resources/icons/hf-custom/venezio/7407-015-7407-016.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "7053-029"
+        },
+        {
+          "id": "7053-023"
+        }
+      ],
+      "collection": "hudson",
+      "name": " 7053-029 && 7053-023",
+      "icon": "./resources/icons/hf-custom/hudson/7053-029-7053-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "55"
+        },
+        {
+          "id": "56"
+        }
+      ],
+      "name": "Motion: 55-56",
+      "icon": "./resources/icons/bradington-young/luxury-motion/55-56.jpg",
+      "brandId": "BY",
+      "collection": "luxury-motion"
+    },
+    {
+      "elements": [
+        {
+          "id": "SK30-022"
+        },
+        {
+          "id": "SK30-031"
+        },
+        {
+          "id": "SK30-023"
+        }
+      ],
+      "collection": "vera",
+      "brandId": "HF",
+      "name": "SK30-022 && SK30-031 && SK30-023",
+      "icon": "./resources/icons/hf-custom/vera/SK30-022-SK30-031-SK30-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "SK34-022"
+        },
+        {
+          "id": "SK34-031"
+        },
+        {
+          "id": "SK34-023"
+        }
+      ],
+      "collection": "nora",
+      "brandId": "HF",
+      "name": "SK34-022 && SK34-031 && SK34-023",
+      "icon": "./resources/icons/hf-custom/nora/SK34-022-SK34-031-SK34-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "SK33-022"
+        },
+        {
+          "id": "SK33-031"
+        },
+        {
+          "id": "SK33-023"
+        }
+      ],
+      "collection": "nellie",
+      "brandId": "HF",
+      "name": "SK33-022 && SK33-031 && SK33-023",
+      "icon": "./resources/icons/hf-custom/nellie/SK33-022-SK33-031-SK33-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "SK32-022"
+        },
+        {
+          "id": "SK32-031"
+        },
+        {
+          "id": "SK32-023"
+        }
+      ],
+      "collection": "bea",
+      "brandId": "HF",
+      "name": "SK32-022 && SK32-031 && SK32-023",
+      "icon": "./resources/icons/hf-custom/bea/SK32-022-SK32-031-SK32-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "SK31-022"
+        },
+        {
+          "id": "SK31-031"
+        },
+        {
+          "id": "SK31-023"
+        }
+      ],
+      "collection": "emme",
+      "brandId": "HF",
+      "name": "SK31-022 && SK31-031 && SK31-023",
+      "icon": "./resources/icons/hf-custom/emme/SK31-022-SK31-031-SK31-023.jpg"
+    },
+    {
+      "elements": [
+        {
+          "id": "001"
+        }
+      ],
+      "name": "Stationary: 001",
+      "icon": "./resources/icons/bradington-young/winter/001.jpg",
+      "collection": "loft-living",
+      "brandId": "HF"
+    },
+    {
+      "elements": [
+        {
+          "id": "001"
+        }
+      ],
+      "name": "Stationary: 001",
+      "icon": "./resources/icons/hf-custom/simply-me/001.jpg",
+      "collection": "simply-me",
+      "brandId": "HF"
+    }
+  ],
+  "frames": [
+    {
+      "sku": "2848-Q2_Z4",
+      "id": "2848-Q2_Z4",
+      "icon": "",
+      "name": "Rounded Track Queen Sleeper",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {},
+      "status": "Complete"
+    },
+    {
+      "sku": "M000-LSECT3",
+      "id": "M000-LSECT3",
+      "icon": "",
+      "name": "Magnificent Motion L Sectional",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {},
+      "status": "Complete"
+    },
+    {
+      "sku": "M000-LSECT3-L",
+      "id": "M000-LSECT3-L",
+      "icon": "",
+      "name": "Magnificent Leather Motion L Sectional",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {},
+      "status": "Complete"
+    },
+    {
+      "sku": "4027-K3470",
+      "id": "4027-K3470",
+      "icon": "",
+      "name": "HideAway Trestle Counter Table",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {},
+      "status": "Complete"
+    },
+    {
+      "sku": "1144-09",
+      "id": "1144-09",
+      "icon": "",
+      "name": "Trent Swivel",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {},
+      "status": "Complete"
+    },
+    {
+      "sku": "406-25",
+      "id": "406-25",
+      "icon": "./resources/icons/bradington-young/static-frames/batch-1/406-25.jpg",
+      "name": "Barnabus Club Chair",
+      "batchNumber": 1,
+      "brandId": "BY",
+      "staticFrame": true,
+      "applicationAreas": {
+        "ContrastingOutArm": true,
+        "ContrastingInsideBack": true,
+        "ContrastingInBackPanel": true,
+        "ContrastingOutsideBack": true,
+        "ContrastingExtraBorder": true,
+        "ContrastingBorder": true,
+        "ContrastingCushion": true
+      },
+      "status": "Complete"
+    }
+  ],
+  "nailColors": [
+    {
+      "name": "Black Nickel",
+      "id": "BlackNickel",
+      "icon": "./resources/icons/nails/BlackNickel.jpg",
+      "metalness": 0.8,
+      "roughness": 0.25,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/BlackNickel.jpg"
+    },
+    {
+      "name": "Brass",
+      "id": "Brass",
+      "icon": "./resources/icons/nails/Brass.jpg",
+      "metalness": 0.3,
+      "roughness": 0.5,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/Brass.jpg"
+    },
+    {
+      "name": "French Natural",
+      "id": "FrenchNatural",
+      "icon": "./resources/icons/nails/FrenchNatural.jpg",
+      "metalness": 0.3,
+      "roughness": 0.25,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/FrenchNatural.jpg"
+    },
+    {
+      "name": "Gun Metal",
+      "id": "GunMetal",
+      "icon": "./resources/icons/nails/GunMetal.jpg",
+      "metalness": 0.7,
+      "roughness": 0.25,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/GunMetal.jpg"
+    },
+    {
+      "name": "Natural",
+      "id": "Natural",
+      "icon": "./resources/textures/woods/HF Custom Natural/HF Custom Natural_icon.jpg",
+      "metalness": 0.5,
+      "roughness": 0.5,
+      "repeatHeight": 17,
+      "repeatWidth": 17,
+      "map": "./resources/textures/woods/HF Custom Natural/HF Custom Natural.jpg",
+      "type": "Wood",
+      "sku": "Natural",
+      "brandId": "HF",
+      "saturation": 1.05,
+      "contrast": 1.01,
+      "brightness": 1.4,
+      "green": 0.97,
+      "status": "Complete",
+      "roughnessMap": "./resources/textures/woods/HF Custom Natural/HF Custom Natural_roughness.jpg",
+      "normalMap": "./resources/textures/woods/HF Custom Natural/HF Custom Natural_normal.jpg"
+    },
+    {
+      "name": "Nickel",
+      "id": "Nickel",
+      "icon": "./resources/icons/nails/Nickel.jpg",
+      "metalness": 0.9,
+      "roughness": 0.15,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/Nickel.jpg"
+    },
+    {
+      "name": "Old Gold",
+      "id": "OldGold",
+      "icon": "./resources/icons/nails/OldGold.jpg",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/OldGold.jpg"
+    },
+    {
+      "name": "Pewter",
+      "id": "Pewter",
+      "icon": "./resources/icons/nails/Pewter.jpg",
+      "metalness": 0.4,
+      "roughness": 0.3,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/Pewter.jpg"
+    },
+    {
+      "name": "Vintage",
+      "id": "Vintage",
+      "icon": "./resources/icons/nails/Vintage.jpg",
+      "metalness": 0.6,
+      "roughness": 0.5,
+      "repeatHeight": 1,
+      "repeatWidth": 1,
+      "map": "./resources/models/nails/Vintage.jpg"
+    }
+  ],
+  "nailPresets": [
+    {
+      "size": "1",
+      "standard": 0.008,
+      "spacing": 0.0155,
+      "radius": 0.003935
+    },
+    {
+      "size": "2",
+      "standard": 0.012,
+      "spacing": 0.024,
+      "radius": 0.00559
+    },
+    {
+      "size": " 3",
+      "standard": 0.016,
+      "spacing": 0.028,
+      "radius": 0.00802
+    },
+    {
+      "size": "4",
+      "standard": 0.0205,
+      "spacing": 0.041,
+      "radius": 0.01033
+    },
+    {
+      "size": "5",
+      "standard": 0.0235,
+      "spacing": 0.047,
+      "radius": 0.011865
+    },
+    {
+      "size": "6",
+      "standard": 0.016,
+      "spacing": 0.033,
+      "radius": 0.007853
+    },
+    {
+      "size": "6_BY",
+      "standard": 0.007,
+      "spacing": 0.014,
+      "radius": 0.003556
+    },
+    {
+      "size": "7",
+      "standard": 0.0105,
+      "spacing": 0.021,
+      "radius": 0.005507
+    },
+    {
+      "size": "9",
+      "standard": 0.0105,
+      "spacing": 0.021,
+      "radius": 0.005507
+    },
+    {
+      "size": "54",
+      "standard": 0.016,
+      "spacing": 0.033,
+      "radius": 0.0078535
+    }
+  ],
+  "materialTypes": [
+    {
+      "name": "Fabric",
+      "icon": "./resources/textures/fabrics/Arezzo_Apple_seamless_icon.jpg"
+    },
+    {
+      "name": "Leather",
+      "icon": "./resources/textures/leather/Alfresco_Brandy_seamless_icon.jpg"
+    }
+  ],
+  "fabrics": [
+    {
+      "type": "Fabric",
+      "brand": "HD Shared Covers",
+      "name": "HD40000-19",
+      "map": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19.webp",
+      "normalMap": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19_normal.jpg",
+      "icon": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19_icon.webp",
+      "repeatWidth": 8,
+      "repeatHeight": 8,
+      "status": "Complete"
+    }
+  ],
+  "leathers": [
+    {
+      "type": "Leather",
+      "brand": "BY Leathers",
+      "name": "901200-87",
+      "map": "./resources/textures/leathers/by-leathers/901200-87/901200-87.webp",
+      "normalMap": "./resources/textures/leathers/by-leathers/901200-87/901200-87_normal.jpg",
+      "aoMap": "./resources/textures/leathers/by-leathers/901200-87/901200-87_AO.jpg",
+      "icon": "./resources/textures/leathers/by-leathers/901200-87/901200-87_icon.webp",
+      "repeatWidth": 8,
+      "repeatHeight": 8,
+      "status": "Complete"
+    }
+  ]
+}
