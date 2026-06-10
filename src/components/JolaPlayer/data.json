@@ -1519,7 +1519,7 @@
       "batchNumber": 1,
       "brandId": "BY",
       "staticFrame": true,
-      "applicationAreas": {},
+      "textures": ["1629-2", "5283-15", "4358-5", "2557-4", "2557-6"],
       "status": "Complete"
     },
     {
@@ -1530,7 +1530,7 @@
       "batchNumber": 1,
       "brandId": "BY",
       "staticFrame": true,
-      "applicationAreas": {},
+      "textures": ["1629-2", "5283-15"],
       "status": "Complete"
     },
     {
@@ -1541,7 +1541,7 @@
       "batchNumber": 1,
       "brandId": "BY",
       "staticFrame": true,
-      "applicationAreas": {},
+      "textures": ["7219-28", "7229-10"],
       "status": "Complete"
     },
     {
@@ -1552,7 +1552,7 @@
       "batchNumber": 1,
       "brandId": "BY",
       "staticFrame": true,
-      "applicationAreas": {},
+      "textures": ["7219-28", "7229-10"],
       "status": "Complete"
     },
     {
@@ -1563,26 +1563,7 @@
       "batchNumber": 1,
       "brandId": "BY",
       "staticFrame": true,
-      "applicationAreas": {},
-      "status": "Complete"
-    },
-    {
-      "sku": "406-25",
-      "id": "406-25",
-      "icon": "./resources/icons/bradington-young/static-frames/batch-1/406-25.jpg",
-      "name": "Barnabus Club Chair",
-      "batchNumber": 1,
-      "brandId": "BY",
-      "staticFrame": true,
-      "applicationAreas": {
-        "ContrastingOutArm": true,
-        "ContrastingInsideBack": true,
-        "ContrastingInBackPanel": true,
-        "ContrastingOutsideBack": true,
-        "ContrastingExtraBorder": true,
-        "ContrastingBorder": true,
-        "ContrastingCushion": true
-      },
+      "textures": ["Fawn", "Sandstone", "Navy", "Tidal Blue"],
       "status": "Complete"
     }
   ],
@@ -1764,11 +1745,12 @@
     {
       "type": "Fabric",
       "brand": "Bassett",
-      "name": "1629-2_Barrington Sesame",
-      "map": "./resources/textures/fabrics/1629-2_Barrington Sesame/1629-2_Barrington Sesame.webp",
-      "normalMap": "./resources/textures/fabrics/1629-2_Barrington Sesame/1629-2_Barrington Sesame_normal.jpg",
-      "aoMap": "./resources/textures/fabrics/1629-2_Barrington Sesame/1629-2_Barrington Sesame_AO.jpg",
-      "icon": "./resources/textures/fabrics/1629-2_Barrington Sesame/1629-2_Barrington Sesame_icon.webp",
+      "sku": "1629-2",
+      "name": "1629-2_Sesame",
+      "map": "./resources/textures/fabrics/1629-2_Sesame/1629-2_Sesame.webp",
+      "normalMap": "./resources/textures/fabrics/1629-2_Sesame/1629-2_Sesame_normal.jpg",
+      "aoMap": "./resources/textures/fabrics/1629-2_Sesame/1629-2_Sesame_AO.jpg",
+      "icon": "./resources/textures/fabrics/1629-2_Sesame/1629-2_Sesame_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"
@@ -1776,11 +1758,12 @@
     {
       "type": "Fabric",
       "brand": "Bassett",
-      "name": "4358-5",
-      "map": "./resources/textures/fabrics/4358-5/4358-5.webp",
-      "normalMap": "./resources/textures/fabrics/4358-5/4358-5_normal.jpg",
-      "aoMap": "./resources/textures/fabrics/4358-5/4358-5_AO.jpg",
-      "icon": "./resources/textures/fabrics/4358-5/4358-5_icon.webp",
+      "sku": "4358-5",
+      "name": "4358-5_Blue",
+      "map": "./resources/textures/fabrics/4358-5_Blue/4358-5_Blue.webp",
+      "normalMap": "./resources/textures/fabrics/4358-5_Blue/4358-5_Blue_normal.jpg",
+      "aoMap": "./resources/textures/fabrics/4358-5_Blue/4358-5_Blue_AO.jpg",
+      "icon": "./resources/textures/fabrics/4358-5_Blue/4358-5_Blue_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"
@@ -1788,11 +1771,12 @@
     {
       "type": "Fabric",
       "brand": "Bassett",
-      "name": "5283-15_Alanna Ocean",
-      "map": "./resources/textures/fabrics/5283-15_Alanna Ocean/5283-15_Alanna Ocean.webp",
-      "normalMap": "./resources/textures/fabrics/5283-15_Alanna Ocean/5283-15_Alanna Ocean_normal.jpg",
-      "aoMap": "./resources/textures/fabrics/5283-15_Alanna Ocean/5283-15_Alanna Ocean_AO.jpg",
-      "icon": "./resources/textures/fabrics/5283-15_Alanna Ocean/5283-15_Alanna Ocean_icon.webp",
+      "sku": "5283-15",
+      "name": "5283-15_Ocean",
+      "map": "./resources/textures/fabrics/5283-15_Ocean/5283-15_Ocean.webp",
+      "normalMap": "./resources/textures/fabrics/5283-15_Ocean/5283-15_Ocean_normal.jpg",
+      "aoMap": "./resources/textures/fabrics/5283-15_Ocean/5283-15_Ocean_AO.jpg",
+      "icon": "./resources/textures/fabrics/5283-15_Ocean/5283-15_Ocean_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"
@@ -1800,22 +1784,25 @@
     {
       "type": "Fabric",
       "brand": "Bassett",
-      "name": "7229-10_Tucson Star Dust",
-      "map": "./resources/textures/fabrics/7229-10_Tucson Star Dust/7229-10_Tucson Star Dust.webp",
-      "normalMap": "./resources/textures/fabrics/7229-10_Tucson Star Dust/7229-10_Tucson Star Dust_normal.jpg",
-      "aoMap": "./resources/textures/fabrics/7229-10_Tucson Star Dust/7229-10_Tucson Star Dust_AO.jpg",
-      "icon": "./resources/textures/fabrics/7229-10_Tucson Star Dust/7229-10_Tucson Star Dust_icon.webp",
+      "sku": "2557-4",
+      "name": "2557-4_Ranchero Oliver",
+      "map": "./resources/textures/fabrics/2557-4_Ranchero Oliver/2557-4_Ranchero Oliver.webp",
+      "normalMap": "./resources/textures/fabrics/2557-4_Ranchero Oliver/2557-4_Ranchero Oliver_normal.jpg",
+      "aoMap": "./resources/textures/fabrics/2557-4_Ranchero Oliver/2557-4_Ranchero Oliver_AO.jpg",
+      "icon": "./resources/textures/fabrics/2557-4_Ranchero Oliver/2557-4_Ranchero Oliver_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"
     },
     {
       "type": "Fabric",
-      "brand": "HD Shared Covers",
-      "name": "HD40000-19",
-      "map": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19.webp",
-      "normalMap": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19_normal.jpg",
-      "icon": "./resources/textures/fabrics/hd-shared-covers/HD40000-19/HD40000-19_icon.webp",
+      "brand": "Bassett",
+      "sku": "2557-6",
+      "name": "2557-6_Ranchero Saddle",
+      "map": "./resources/textures/fabrics/2557-6_Ranchero Saddle/2557-6_Ranchero Saddle.webp",
+      "normalMap": "./resources/textures/fabrics/2557-6_Ranchero Saddle/2557-6_Ranchero Saddle_normal.jpg",
+      "aoMap": "./resources/textures/fabrics/2557-6_Ranchero Saddle/2557-6_Ranchero Saddle_AO.jpg",
+      "icon": "./resources/textures/fabrics/2557-6_Ranchero Saddle/2557-6_Ranchero Saddle_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"
@@ -1825,6 +1812,7 @@
     {
       "type": "Leather",
       "brand": "Bassett",
+      "sku": "7219-28",
       "name": "7219-28_Sterling Cocoa",
       "map": "./resources/textures/leathers/7219-28_Sterling Cocoa/7219-28_Sterling Cocoa.webp",
       "normalMap": "./resources/textures/leathers/7219-28_Sterling Cocoa/7219-28_Sterling Cocoa_normal.jpg",
@@ -1835,12 +1823,12 @@
     },
     {
       "type": "Leather",
-      "brand": "BY Leathers",
-      "name": "901200-87",
-      "map": "./resources/textures/leathers/by-leathers/901200-87/901200-87.webp",
-      "normalMap": "./resources/textures/leathers/by-leathers/901200-87/901200-87_normal.jpg",
-      "aoMap": "./resources/textures/leathers/by-leathers/901200-87/901200-87_AO.jpg",
-      "icon": "./resources/textures/leathers/by-leathers/901200-87/901200-87_icon.webp",
+      "brand": "Bassett",
+      "sku": "7229-10",
+      "name": "7229-10_Tuscon Star Dust",
+      "map": "./resources/textures/leathers/7229-10_Tuscon Star Dust/7229-10_Tuscon Star Dust.webp",
+      "normalMap": "./resources/textures/leathers/7229-10_Tuscon Star Dust/7229-10_Tuscon Star Dust_normal.jpg",
+      "icon": "./resources/textures/leathers/7229-10_Tuscon Star Dust/7229-10_Tuscon Star Dust_icon.webp",
       "repeatWidth": 8,
       "repeatHeight": 8,
       "status": "Complete"

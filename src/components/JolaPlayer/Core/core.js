@@ -294,10 +294,10 @@ export default class Core {
     };
 
     this.signalModelConfigurationChange =
-      options?.signalModelConfigurationChange || (() => {});
-    this.setModelLoading = options?.setModelLoading || (() => {});
-    this.setSwapInitiated = options?.setSwapInitiated || (() => {});
-    this.setSwapCompleted = options?.setSwapCompleted || (() => {});
+      options?.signalModelConfigurationChange || (() => { });
+    this.setModelLoading = options?.setModelLoading || (() => { });
+    this.setSwapInitiated = options?.setSwapInitiated || (() => { });
+    this.setSwapCompleted = options?.setSwapCompleted || (() => { });
 
     this.setSaturationShaderValues();
   }
@@ -511,15 +511,7 @@ export default class Core {
         frame.collection === this.collection && frame.id === element.id,
     );
     //TODO: Fix conditions for frame addition to url
-    let modelURL = `${this.resourcesPath}/models/${this.brand.modelPath}/${
-      this.collection
-    }/${
-      this.brand.id === "BY" ||
-      this.collection === "loft-living" ||
-      this.collection === "simply-me"
-        ? "frame-"
-        : ""
-    }${modelData.id}.gltf `;
+    let modelURL = `${this.resourcesPath}/models/${modelData.id}/${modelData.id}.gltf `;
 
     let modelObject = Object.assign({}, modelData);
     modelObject.url = modelURL;
@@ -848,9 +840,9 @@ export default class Core {
       if (nailGroup.curveParameters) {
         nailGroup.visible = nailGroup.parentCurve.includes("standard_nail_")
           ? `#${nailGroup.curveParameters.nailSize}` ===
-            this.selectedNailOptionStandard
+          this.selectedNailOptionStandard
           : `#${nailGroup.curveParameters.nailSize}` ===
-            this.selectedNailOptionStandard2;
+          this.selectedNailOptionStandard2;
       }
     });
   }
@@ -887,15 +879,13 @@ export default class Core {
 
     this.clearSelected();
     //TODO: Fix conditions for frame addition to url
-    let modelURL = `${this.resourcesPath}/models/${this.brand.modelPath}/${
-      this.collection
-    }/low-poly/${
-      this.brand.id === "BY" ||
-      this.collection === "loft-living" ||
-      this.collection === "simply-me"
+    let modelURL = `${this.resourcesPath}/models/${this.brand.modelPath}/${this.collection
+      }/low-poly/${this.brand.id === "BY" ||
+        this.collection === "loft-living" ||
+        this.collection === "simply-me"
         ? "frame-"
         : ""
-    }${id}.gltf`;
+      }${id}.gltf`;
 
     let exists = await this.tryFetchModel(modelURL);
 
@@ -1584,7 +1574,7 @@ export default class Core {
       1;
     this.mouse.y =
       -((event.clientY - rect.top) / this.renderer.domElement.clientHeight) *
-        2 +
+      2 +
       1;
 
     if (!this.controls.enabled) {
@@ -1716,6 +1706,7 @@ export default class Core {
   }
 
   async loadObjects(modelDatas) {
+    console.trace("Loading models...");
     const promises = modelDatas.map((modelData) => {
       return new Promise((resolve) => {
         this.gltfLoader.load(
@@ -1873,12 +1864,10 @@ export default class Core {
       model.url,
       async (result) => {
         try {
-          // await this.loadModelMaps(model, result.scene);
 
           this.model.add(result.scene);
           this.setSize(result.scene);
 
-          this.checkForStandardMaterial(result.scene);
 
           result.scene.userData.model = model;
 
@@ -1913,7 +1902,7 @@ export default class Core {
             window.dispatchEvent(new Event("animationsNotAvailable"));
           }
 
-    
+
           this.updateTexture();
 
           this.modelLoaded = true;
@@ -1949,11 +1938,10 @@ export default class Core {
       this.selectedBaseType = data.legSwitch[0];
     }
 
-    let legPath = `${
-      this.resourcesPath
-    }/models/legs/${this.selectedBaseType.name
-      .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
-      .toLowerCase()}s/leg-${this.selectedBaseType.sku.replace("#", "")}.gltf`;
+    let legPath = `${this.resourcesPath
+      }/models/legs/${this.selectedBaseType.name
+        .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+        .toLowerCase()}s/leg-${this.selectedBaseType.sku.replace("#", "")}.gltf`;
 
     let leg = (await this.loadObject(legPath)).scene;
 
@@ -1996,20 +1984,20 @@ export default class Core {
 
     this.setCurrentStaticModelsData();
 
-    // if (this.selectedFrame) {
-    //   if (this.staticFrame) {
-    //     await this.loadModel(this.selectedFrame);
-    //   } else {
-    //     if (this.selectedPopularConfiguration) {
-    //       this.modelConfiguration = this.selectedPopularConfiguration;
-    //     } else {
-    //       this.modelConfiguration = {
-    //         elements: [this.selectedFrame],
-    //       };
-    //     }
-    //     this.loadConfiguration();
-    //   }
-    // }
+    if (this.selectedFrame) {
+      if (this.staticFrame) {
+        await this.loadModel(this.selectedFrame);
+      } else {
+        if (this.selectedPopularConfiguration) {
+          this.modelConfiguration = this.selectedPopularConfiguration;
+        } else {
+          this.modelConfiguration = {
+            elements: [this.selectedFrame],
+          };
+        }
+        this.loadConfiguration();
+      }
+    }
 
     this.selectedNailOptionStandard =
       this.selectedNailOptions?.nailOptionStandard ||
@@ -2020,8 +2008,8 @@ export default class Core {
 
     await this.setNailColor(
       this.selectedNailOptions?.nailColor ||
-        this.selectedFrame?.nails?.defaultNailFinish ||
-        this.defaultNailColor.id,
+      this.selectedFrame?.nails?.defaultNailFinish ||
+      this.defaultNailColor.id,
     );
 
     if (this.selectedArmType?.nails) {
@@ -2067,9 +2055,8 @@ export default class Core {
       if (!this.collectionMaps) {
         let collectionMapsObject;
 
-        const customMapPath = `${this.resourcesPath}/models/${
-          this.brand.modelPath
-        }/${this.collection}/custom-maps`;
+        const customMapPath = `${this.resourcesPath}/models/${this.brand.modelPath
+          }/${this.collection}/custom-maps`;
 
         switch (this.collection) {
           case "luxe-for-living":
@@ -2337,33 +2324,6 @@ export default class Core {
       },
     };
 
-    if (
-      !this.staticFramesConfigurator &&
-      (this.brand.id === "BY" ||
-        this.collection === "loft-living" ||
-        this.collection === "simply-me")
-    ) {
-      if (!this.collectionLeg)
-        this.collectionLeg = (
-          await this.loadObject(
-            `${this.resourcesPath}/models/${this.brand.modelPath}/${
-              this.collection
-            }/legs.gltf`,
-          )
-        ).scene;
-      if (
-        !this.defaultSupportLeg &&
-        (this.collection === "plaza-midwood" ||
-          this.collection === "luxury-motion")
-      )
-        this.defaultSupportLeg = (
-          await this.loadObject(
-            `${this.resourcesPath}/models/${this.brand.modelPath}/${
-              this.collection
-            }/default_support_leg.gltf`,
-          )
-        ).scene;
-    }
   }
 
   async loadConfiguration() {
@@ -2467,18 +2427,6 @@ export default class Core {
       }
 
       this.model.add(newModel);
-
-      if (this.collectionOptions["baseTypes"]) {
-        window.dispatchEvent(new Event("legSwitchAvailable"));
-      } else {
-        window.dispatchEvent(new Event("legSwitchNotAvailable"));
-      }
-
-      if (this.collectionOptions["seatCushionTypes"]) {
-        this.checkSeatTypes(this.modelConfiguration);
-      } else {
-        window.dispatchEvent(new Event("seatCushionSwitchNotAvailable"));
-      }
     }
 
     this.updateModel();
@@ -2531,9 +2479,8 @@ export default class Core {
   }
 
   async loadMapsPerModelSSW(collectionName) {
-    let customMapPath = `${this.resourcesPath}/models/${
-      this.brand.modelPath
-    }/static-frames/custom-maps`;
+    let customMapPath = `${this.resourcesPath}/models/${this.brand.modelPath
+      }/static-frames/custom-maps`;
     switch (collectionName) {
       case "Havana":
         await this.loadFabric(
@@ -2970,26 +2917,23 @@ export default class Core {
           },
           "wood_frame",
         );
-      break;
+        break;
       default:
         break;
     }
   }
 
   async sswLoadTexturePerSku(model, materialName) {
-    let path = `${this.resourcesPath}/models/${
-      this.brand.modelPath
-    }/static-frames/custom-maps`;
+    let path = `${this.resourcesPath}/models/${this.brand.modelPath
+      }/static-frames/custom-maps`;
 
     let dashedMaterialName = materialName.replace(" ", "-");
     let lowDashedMaterialName = materialName.replace(" ", "_");
 
-    let baseColorPath = `${path}/${dashedMaterialName.toLowerCase()}/${
-      model.collectionName
-    }/${model.collectionName}-${dashedMaterialName}_${model.sku}.jpg`;
-    let normalMapPath = `${path}/${dashedMaterialName.toLowerCase()}/${
-      model.collectionName
-    }/${model.collectionName}-${dashedMaterialName}_${model.sku}_Normal.jpg`;
+    let baseColorPath = `${path}/${dashedMaterialName.toLowerCase()}/${model.collectionName
+      }/${model.collectionName}-${dashedMaterialName}_${model.sku}.jpg`;
+    let normalMapPath = `${path}/${dashedMaterialName.toLowerCase()}/${model.collectionName
+      }/${model.collectionName}-${dashedMaterialName}_${model.sku}_Normal.jpg`;
 
     let materialObj = {
       map: baseColorPath,
@@ -3008,12 +2952,10 @@ export default class Core {
     let batchFolderName = `${this.brand.modelPath}/static-frames/`;
     let mapFolderLocation =
       this.loadMapPerModelCollection || byoModelExeptions
-        ? `${this.resourcesPath}/models/${this.brand.modelPath}/${
-            this.collection
-          }/custom-maps/${modelData.sku}/`
-        : `${this.resourcesPath}/models/${batchFolderName}/batch-${
-            modelData.batchNumber
-          }/${modelData.sku}/`;
+        ? `${this.resourcesPath}/models/${this.brand.modelPath}/${this.collection
+        }/custom-maps/${modelData.sku}/`
+        : `${this.resourcesPath}/models/${batchFolderName}/batch-${modelData.batchNumber
+        }/${modelData.sku}/`;
 
     if (batchFolderName) {
       let loadedMaps = await this.loadObjectMappedTextures({
@@ -3100,14 +3042,11 @@ export default class Core {
         return null;
     }
 
-    let backCushionUrl = `${this.resourcesPath}/models/${
-      this.brand.modelPath
-    }/${this.collection}/back-cushions/frame-${
-      modelData.sku
-    }${backCushionFileName}.gltf`;
-    let frontUrl = `${this.resourcesPath}/models/${this.brand.modelPath}/${
-      this.collection
-    }/fronts/frame-${modelData.sku}${frontFileName}.gltf`;
+    let backCushionUrl = `${this.resourcesPath}/models/${this.brand.modelPath
+      }/${this.collection}/back-cushions/frame-${modelData.sku
+      }${backCushionFileName}.gltf`;
+    let frontUrl = `${this.resourcesPath}/models/${this.brand.modelPath}/${this.collection
+      }/fronts/frame-${modelData.sku}${frontFileName}.gltf`;
 
     let backCushion = (await this.loadObject(backCushionUrl)).scene;
     let front = (await this.loadObject(frontUrl)).scene;
@@ -3496,9 +3435,8 @@ export default class Core {
   }
 
   async loadArm(newModel, modelData, draggedModel = false) {
-    let path = `${this.resourcesPath}/models/${this.brand.modelPath}/${
-      this.collection
-    }/`;
+    let path = `${this.resourcesPath}/models/${this.brand.modelPath}/${this.collection
+      }/`;
 
     let leftArmURL = draggedModel
       ? `${path}low-poly/side-${this.selectedArmType.sku}-L.gltf`
@@ -3602,20 +3540,20 @@ export default class Core {
         ) {
           let leftArmClone = draggedModel
             ? this.loadedArms
-                .find(
-                  (x) =>
-                    x.userData.sku === this.selectedArmType.sku &&
-                    x.userData.url.includes(`-L`) &&
-                    x.userData.url.includes(`low-poly`),
-                )
-                .clone()
+              .find(
+                (x) =>
+                  x.userData.sku === this.selectedArmType.sku &&
+                  x.userData.url.includes(`-L`) &&
+                  x.userData.url.includes(`low-poly`),
+              )
+              .clone()
             : this.loadedArms
-                .find(
-                  (x) =>
-                    x.userData.sku === this.selectedArmType.sku &&
-                    x.userData.url.includes(`-L`),
-                )
-                .clone();
+              .find(
+                (x) =>
+                  x.userData.sku === this.selectedArmType.sku &&
+                  x.userData.url.includes(`-L`),
+              )
+              .clone();
 
           let leftArmSocketPosition =
             leftArmClone.getObjectByName("side_L").position;
@@ -3648,20 +3586,20 @@ export default class Core {
         ) {
           let rightArmClone = draggedModel
             ? this.loadedArms
-                .find(
-                  (x) =>
-                    x.userData.sku === this.selectedArmType.sku &&
-                    x.userData.url.includes(`${this.selectedArmType.sku}-R`) &&
-                    x.userData.url.includes(`low-poly`),
-                )
-                .clone()
+              .find(
+                (x) =>
+                  x.userData.sku === this.selectedArmType.sku &&
+                  x.userData.url.includes(`${this.selectedArmType.sku}-R`) &&
+                  x.userData.url.includes(`low-poly`),
+              )
+              .clone()
             : this.loadedArms
-                .find(
-                  (x) =>
-                    x.userData.sku === this.selectedArmType.sku &&
-                    x.userData.url.includes(`${this.selectedArmType.sku}-R`),
-                )
-                .clone();
+              .find(
+                (x) =>
+                  x.userData.sku === this.selectedArmType.sku &&
+                  x.userData.url.includes(`${this.selectedArmType.sku}-R`),
+              )
+              .clone();
           let rightArmSocketPosition =
             rightArmClone.getObjectByName("side_R").position;
 
@@ -3800,7 +3738,7 @@ export default class Core {
     // Only flag a render if the camera actually moved (threshold to ignore damping drift)
     var cameraMoved =
       this._prevCameraPosition.distanceToSquared(this.camera.position) >
-        1e-10 ||
+      1e-10 ||
       this._prevControlsTarget.distanceToSquared(this.controls.target) > 1e-10;
     if (cameraMoved) {
       this._needsRender = true;
@@ -4042,8 +3980,8 @@ export default class Core {
           let material = element.material.name.includes("_welt")
             ? false
             : this.materials.find(
-                (material) => material.name === element.material.name,
-              );
+              (material) => material.name === element.material.name,
+            );
 
           if (!material) {
             //First check if it fallbacks on main material
@@ -4144,8 +4082,7 @@ export default class Core {
                 element.material.sheenColor.set(material.sheenColor);
               } else {
                 console.warn(
-                  `Property sheenColor couldn't be set, ${
-                    element.material.name
+                  `Property sheenColor couldn't be set, ${element.material.name
                   } is not type of MeshPhysicalMaterial`,
                 );
               }
@@ -4233,21 +4170,21 @@ export default class Core {
                 element.material.normalMap = element.userData
                   .collectionExclusion
                   ? this.collectionMaps.customCushion[
-                      `${this.selectedMaterialType.toLowerCase()}`
-                    ].normalMap
+                    `${this.selectedMaterialType.toLowerCase()}`
+                  ].normalMap
                   : this.collectionMaps.defaultCushion[
-                      `${this.selectedMaterialType.toLowerCase()}`
-                    ].normalMap;
+                    `${this.selectedMaterialType.toLowerCase()}`
+                  ].normalMap;
 
                 element.material.normalMap.channel = 1;
 
                 element.material.aoMap = element.userData.collectionExclusion
                   ? this.collectionMaps.customCushion[
-                      `${this.selectedMaterialType.toLowerCase()}`
-                    ].aoMap
+                    `${this.selectedMaterialType.toLowerCase()}`
+                  ].aoMap
                   : this.collectionMaps.defaultCushion[
-                      `${this.selectedMaterialType.toLowerCase()}`
-                    ].aoMap;
+                    `${this.selectedMaterialType.toLowerCase()}`
+                  ].aoMap;
                 element.material.aoMap.channel = 1;
                 element.material.roughnessMap = null;
 
@@ -6126,20 +6063,16 @@ export default class Core {
              vec3 AvgLumin  = vec3(AvgLumR, AvgLumG, AvgLumB);
              const vec3 LumCoeff = vec3(0.2125, 0.7154, 0.0721);
 
-             vec3 brightness  = sampledDiffuseColor.rgb * ${
-               this.saturation.brightness
-             };
+             vec3 brightness  = sampledDiffuseColor.rgb * ${this.saturation.brightness
+        };
              vec3 intensity = vec3(dot(brightness, LumCoeff));
-             vec3 saturation  = mix(intensity, brightness, ${
-               this.saturation.saturation
-             });
-             vec3 contrast  = mix(AvgLumin, saturation, ${
-               this.saturation.contrast
-             });
+             vec3 saturation  = mix(intensity, brightness, ${this.saturation.saturation
+        });
+             vec3 contrast  = mix(AvgLumin, saturation, ${this.saturation.contrast
+        });
 
-             vec3 color = vec3(${this.saturation.red}, ${
-               this.saturation.green
-             }, ${this.saturation.blue});
+             vec3 color = vec3(${this.saturation.red}, ${this.saturation.green
+        }, ${this.saturation.blue});
 
              diffuseColor = vec4(contrast.r * color.r, contrast.g * color.g, contrast.b * color.b, sampledDiffuseColor.a);
 
@@ -6446,7 +6379,7 @@ export default class Core {
           }
         }
       }
-    } catch (e) {}
+    } catch (e) { }
 
     const lowCores =
       navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4;
