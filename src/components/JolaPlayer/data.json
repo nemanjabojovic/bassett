@@ -969,301 +969,6 @@
     {
       "elements": [
         {
-          "id": "55"
-        },
-        {
-          "id": "67"
-        },
-        {
-          "id": "56"
-        }
-      ],
-      "name": "Motion: 55-67-56",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/55-67-56.jpg",
-      "collection": "luxe-for-living",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "68"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Stationary: 57-68-58",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/57-68-58.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "41"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Stationary: 41-58",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/41-58.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "55"
-        },
-        {
-          "id": "65"
-        },
-        {
-          "id": "56"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Motion: 55-65-56",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/55-65-56.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "66"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Stationary: 57-66-58",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/57-66-58.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "73"
-        },
-        {
-          "id": "37"
-        },
-        {
-          "id": "07"
-        },
-        {
-          "id": "18"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Motion: 73-37-07-18",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/73-37-07-18.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "61"
-        },
-        {
-          "id": "65"
-        },
-        {
-          "id": "56"
-        }
-      ],
-      "collection": "luxe-for-living",
-      "brandId": "BY",
-      "name": "Motion: 61-65-56",
-      "icon": "./resources/icons/bradington-young/luxe-for-living/61-65-56.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "68"
-        },
-        {
-          "id": "84"
-        }
-      ],
-      "name": "Stationary: 57-68-84",
-      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-68-84.jpg",
-      "collection": "sectional-seating-by-design",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "93"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "name": "Stationary: 93-58",
-      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/93-58.jpg",
-      "collection": "sectional-seating-by-design",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "68"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "name": "Stationary: 57-68-58",
-      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-68-58.jpg",
-      "collection": "sectional-seating-by-design",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "42"
-        }
-      ],
-      "name": "Stationary: 57-42",
-      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/57-42.jpg",
-      "collection": "sectional-seating-by-design",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "93"
-        },
-        {
-          "id": "84"
-        }
-      ],
-      "name": "Stationary: 93-84",
-      "icon": "./resources/icons/bradington-young/sectional-seating-by-design/93-84.jpg",
-      "collection": "sectional-seating-by-design",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "57"
-        },
-        {
-          "id": "38"
-        },
-        {
-          "id": "58"
-        }
-      ],
-      "name": "Stationary: 57-38-58",
-      "icon": "./resources/icons/bradington-young/plaza-midwood/41-38-42.jpg",
-      "collection": "plaza-midwood",
-      "brandId": "BY",
-      "nails": true
-    },
-    {
-      "elements": [
-        {
-          "id": "625-57"
-        },
-        {
-          "id": "625-94"
-        }
-      ],
-      "name": "Stationary: 625-57-625-94",
-      "icon": "./resources/icons/bradington-young/winter/625-57-625-94.jpg",
-      "collection": "winter",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "625-93"
-        },
-        {
-          "id": "625-84"
-        }
-      ],
-      "name": "Stationary: 625-93-625-84",
-      "icon": "./resources/icons/bradington-young/winter/625-93-625-84.jpg",
-      "collection": "winter",
-      "brandId": "BY"
-    },
-    {
-      "elements": [
-        {
-          "id": "M101-835L-F"
-        },
-        {
-          "id": "M101-860-F"
-        },
-        {
-          "id": "M101-835-F"
-        },
-        {
-          "id": "M101-860-F"
-        },
-        {
-          "id": "M101-835R-F"
-        }
-      ],
-      "collection": "lyon-fabric",
-      "brandId": "MF",
-      "name": "M101-835L-F & M101-860-F & M101-835-F & M101-860-F & M101-835R-F",
-      "icon": "./resources/icons/m-furnishings/lyon-fabric/M101-835L-F-M101-860-F-M101-835-F-M101-860-F-M101-835R-F.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "M115-821L-F"
-        },
-        {
-          "id": "M115-870-F"
-        },
-        {
-          "id": "M115-821R-F"
-        }
-      ],
-      "collection": "myrtle-fabric",
-      "brandId": "MF",
-      "name": "M115-821L-F & M115-870-F &M115-821R-F",
-      "icon": "./resources/icons/m-furnishings/myrtle-fabric/M115-821L-F-M115-870-F-M115-821R-F.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "7401-015"
-        },
-        {
-          "id": "7401-016"
-        }
-      ],
-      "collection": "chelsea",
-      "brandId": "HF",
-      "name": "7401-015 && 7401-016",
-      "icon": "./resources/icons/hf-custom/chelsea/7401-015-7401-016.jpg"
-    },
-    {
-      "elements": [
-        {
           "id": "7301-015"
         },
         {
@@ -1293,221 +998,71 @@
     {
       "elements": [
         {
-          "id": "7408-043"
-        },
-        {
-          "id": "7408-017"
-        },
-        {
-          "id": "7408-017"
-        },
-        {
-          "id": "7408-026"
+          "id": "1144-09"
         }
       ],
-      "collection": "donte",
-      "brandId": "HF",
-      "name": "7408-043 && 7408-017 && 7408-017 && 7408-026",
-      "icon": "./resources/icons/hf-custom/donte/7408-043-7408-017-7408-017-7408-026.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "7054-029"
-        },
-        {
-          "id": "7054-023"
-        }
-      ],
-      "collection": "heath",
-      "brandId": "HF",
-      "name": "7054-029 && 7054-023",
-      "icon": "./resources/icons/hf-custom/heath/7054-029-7054-023.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "7403-015"
-        },
-        {
-          "id": "7403-017"
-        },
-        {
-          "id": "7403-017"
-        },
-        {
-          "id": "7403-026"
-        }
-      ],
-      "collection": "monterey",
-      "brandId": "HF",
-      "name": "7403-015 && 7403-017 && 7403-017 && 7403-026",
-      "icon": "./resources/icons/hf-custom/monterey/7403-015-7403-017-7403-017-7403-026.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "CH7114-035"
-        },
-        {
-          "id": "CH7114-067"
-        },
-        {
-          "id": "CH7114-064"
-        }
-      ],
-      "collection": "larabee",
-      "brandId": "HF",
-      "name": "CH7114-035 && CH7114-067 && CH7114-064",
-      "icon": "./resources/icons/hf-custom/larabee/CH7114-035-CH7114-067-CH7114-064.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "7407-015"
-        },
-        {
-          "id": "7407-016"
-        }
-      ],
-      "collection": "venezio",
-      "brandId": "HF",
-      "name": "7407-015 && 7407-016",
-      "icon": "./resources/icons/hf-custom/venezio/7407-015-7407-016.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "7053-029"
-        },
-        {
-          "id": "7053-023"
-        }
-      ],
-      "collection": "hudson",
-      "name": " 7053-029 && 7053-023",
-      "icon": "./resources/icons/hf-custom/hudson/7053-029-7053-023.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "55"
-        },
-        {
-          "id": "56"
-        }
-      ],
-      "name": "Motion: 55-56",
-      "icon": "./resources/icons/bradington-young/luxury-motion/55-56.jpg",
+      "collection": "bassett",
       "brandId": "BY",
-      "collection": "luxury-motion"
+      "name": "Trent Swivel",
+      "icon": ""
     },
     {
       "elements": [
         {
-          "id": "SK30-022"
-        },
-        {
-          "id": "SK30-031"
-        },
-        {
-          "id": "SK30-023"
+          "id": "2848-Q2_Z4"
         }
       ],
-      "collection": "vera",
-      "brandId": "HF",
-      "name": "SK30-022 && SK30-031 && SK30-023",
-      "icon": "./resources/icons/hf-custom/vera/SK30-022-SK30-031-SK30-023.jpg"
+      "collection": "bassett",
+      "brandId": "BY",
+      "name": "Rounded Track Queen Sleeper",
+      "icon": ""
     },
     {
       "elements": [
         {
-          "id": "SK34-022"
-        },
-        {
-          "id": "SK34-031"
-        },
-        {
-          "id": "SK34-023"
+          "id": "M000-LSECT3"
         }
       ],
-      "collection": "nora",
-      "brandId": "HF",
-      "name": "SK34-022 && SK34-031 && SK34-023",
-      "icon": "./resources/icons/hf-custom/nora/SK34-022-SK34-031-SK34-023.jpg"
+      "collection": "bassett",
+      "brandId": "BY",
+      "name": "Magnificent Motion L Sectional",
+      "icon": ""
     },
     {
       "elements": [
         {
-          "id": "SK33-022"
-        },
-        {
-          "id": "SK33-031"
-        },
-        {
-          "id": "SK33-023"
+          "id": "M000-LSECT3L"
         }
       ],
-      "collection": "nellie",
-      "brandId": "HF",
-      "name": "SK33-022 && SK33-031 && SK33-023",
-      "icon": "./resources/icons/hf-custom/nellie/SK33-022-SK33-031-SK33-023.jpg"
+      "collection": "bassett",
+      "brandId": "BY",
+      "name": "Magnificent Leather Motion L Sectional",
+      "icon": ""
     },
     {
       "elements": [
         {
-          "id": "SK32-022"
-        },
-        {
-          "id": "SK32-031"
-        },
-        {
-          "id": "SK32-023"
+          "id": "4027-K3470"
         }
       ],
-      "collection": "bea",
-      "brandId": "HF",
-      "name": "SK32-022 && SK32-031 && SK32-023",
-      "icon": "./resources/icons/hf-custom/bea/SK32-022-SK32-031-SK32-023.jpg"
+      "collection": "bassett",
+      "brandId": "BY",
+      "name": "HideAway Trestle Counter Table",
+      "icon": ""
     },
     {
       "elements": [
         {
-          "id": "SK31-022"
+          "id": "M000-LSECT3"
         },
         {
-          "id": "SK31-031"
-        },
-        {
-          "id": "SK31-023"
+          "id": "M000-LSECT3L"
         }
       ],
-      "collection": "emme",
-      "brandId": "HF",
-      "name": "SK31-022 && SK31-031 && SK31-023",
-      "icon": "./resources/icons/hf-custom/emme/SK31-022-SK31-031-SK31-023.jpg"
-    },
-    {
-      "elements": [
-        {
-          "id": "001"
-        }
-      ],
-      "name": "Stationary: 001",
-      "icon": "./resources/icons/bradington-young/winter/001.jpg",
-      "collection": "loft-living",
-      "brandId": "HF"
-    },
-    {
-      "elements": [
-        {
-          "id": "001"
-        }
-      ],
-      "name": "Stationary: 001",
-      "icon": "./resources/icons/hf-custom/simply-me/001.jpg",
-      "collection": "simply-me",
-      "brandId": "HF"
+      "collection": "bassett",
+      "brandId": "BY",
+      "name": "M000-LSECT3 & M000-LSECT3L",
+      "icon": ""
     }
   ],
   "frames": [
@@ -1518,9 +1073,15 @@
       "name": "Trent Swivel",
       "batchNumber": 1,
       "brandId": "BY",
-      "staticFrame": true,
-      "textures": ["1629-2", "5283-15", "4358-5", "2557-4", "2557-6"],
-      "status": "Complete"
+      "textures": [
+        "1629-2",
+        "5283-15",
+        "4358-5",
+        "2557-4",
+        "2557-6"
+      ],
+      "status": "Complete",
+      "collection": "bassett"
     },
     {
       "sku": "2848-Q2_Z4",
@@ -1529,9 +1090,12 @@
       "name": "Rounded Track Queen Sleeper",
       "batchNumber": 1,
       "brandId": "BY",
-      "staticFrame": true,
-      "textures": ["1629-2", "5283-15"],
-      "status": "Complete"
+      "textures": [
+        "1629-2",
+        "5283-15"
+      ],
+      "status": "Complete",
+      "collection": "bassett"
     },
     {
       "sku": "M000-LSECT3",
@@ -1540,20 +1104,36 @@
       "name": "Magnificent Motion L Sectional",
       "batchNumber": 1,
       "brandId": "BY",
-      "staticFrame": true,
-      "textures": ["7219-28", "7229-10"],
-      "status": "Complete"
+      "textures": [
+        "7219-28",
+        "7229-10"
+      ],
+      "pairing": {
+        "right": [
+          "M000-LSECT3L"
+        ]
+      },
+      "status": "Complete",
+      "collection": "bassett"
     },
     {
-      "sku": "M000-LSECT3-L",
-      "id": "M000-LSECT3-L",
+      "sku": "M000-LSECT3L",
+      "id": "M000-LSECT3L",
       "icon": "",
       "name": "Magnificent Leather Motion L Sectional",
       "batchNumber": 1,
       "brandId": "BY",
-      "staticFrame": true,
-      "textures": ["7219-28", "7229-10"],
-      "status": "Complete"
+      "textures": [
+        "7219-28",
+        "7229-10"
+      ],
+      "pairing": {
+        "left": [
+          "M000-LSECT3"
+        ]
+      },
+      "status": "Complete",
+      "collection": "bassett"
     },
     {
       "sku": "4027-K3470",
@@ -1562,9 +1142,48 @@
       "name": "HideAway Trestle Counter Table",
       "batchNumber": 1,
       "brandId": "BY",
-      "staticFrame": true,
-      "textures": ["Fawn", "Sandstone", "Navy", "Tidal Blue"],
-      "status": "Complete"
+      "textures": [
+        "Fawn",
+        "Sandstone",
+        "Navy",
+        "Tidal Blue"
+      ],
+      "status": "Complete",
+      "collection": "bassett"
+    },
+    {
+      "id": "7301-015",
+      "sku": "7301-015",
+      "icon": "./resources/icons/hf-custom/hudson/7301-015.jpg",
+      "collection": "carmel",
+      "status": "Complete",
+      "brandId": "HF",
+      "name": "LAF Chair",
+      "pairing": {
+        "right": [
+          "7301-016",
+          "7301-017",
+          "7301-031",
+          "7301-070"
+        ]
+      }
+    },
+    {
+      "id": "7301-016",
+      "sku": "7301-016",
+      "icon": "./resources/icons/hf-custom/hudson/7301-016.jpg",
+      "collection": "carmel",
+      "status": "Complete",
+      "brandId": "HF",
+      "name": "RAF Chair",
+      "pairing": {
+        "left": [
+          "7301-015",
+          "7301-017",
+          "7301-031",
+          "7301-070"
+        ]
+      }
     }
   ],
   "nailColors": [
